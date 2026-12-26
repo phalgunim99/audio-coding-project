@@ -14,7 +14,7 @@ experiment.
 
 ## What was wrong with the original version
 
-`check_original.py` runs the original notebook's code unchanged on one speech file:
+`check_original.py` runs the original notebook's code unchanged on one speech file (the original code does not seed Optuna, so its numbers change slightly from run to run):
 
 | Method | Coefficients found | MSE | PESQ |
 |---|---|---|---|
